@@ -2,13 +2,69 @@ C++ Operations:
 
 - cout            => Standart output (stdout) 
 - cin             => Standart input (stdin)
-- endl            => flushes to output 
+- endl            => Endline and a little more 
 - flush;          => flushes to exit prematurely, (the a.out file?) 
 - << <<           => output into .out
 - cerr            => display error directly into terminal window 
 
 
 Types:
+
+-declare Variable => type varname(value)
+-declare Pointer  => type *pointername(&varname)    
+    (* => type pointer when declaring | * => when accessing => type Value or derefencing)
+    (** => pointer on a pointer/go one step deeper)
+    (& => type address) 
+    (& => reference when initializing with & (&refname(x)))
+    (pointers can only be assigned with actuall addresses (never 0int 0x1000))
+    - nullptr => points nowhere just initializes
+    
+-const => not changable
 -int
+  -0int => base8
+  -0xint => base 16
+  -0bint => binary 
+  - standart is signed 
+  - unsiged int=> only positive numbers
 -string
+-double 
+-char => ein Buchstabe 'A'
+-bool
+  - True => 1; 
+  - False => 0;
+  - !=0 => True; 
+  - 0=> False
 - \ => escape character for newelines for example or "my name is \"peter\""
+- //coment /*comment*/""
+- :: => globale Variable 
+
+logical :
+A&&B    => and
+A || B  => or
+
+Heap:
+- new => initializes (int *x(new int(5)))
+- delete => deletes (delete x)
+- has to be cleared manually (doesnt dissapear when closing the scope)
+  - when no pointer points there => no way of deleting => memory Leak
+
+
+functions :
+  type name(input){function}
+    - void => doesnt return anything
+    - one line => no {} required
+  if(condition){function}
+  else{function}
+  while(condition){function}
+  do{function} while(condition)
+  for(var, condition, increment){function}
+  namespace xy{function}
+
+  -break
+  -continue
+  -return
+
+  ++i preincrement => immidietly i+1
+  i++ postincrement => works with initaly with i as a copy and after ; with i+1
+
+

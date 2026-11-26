@@ -1,2 +1,9 @@
+
 Enroll in Moodle!! check all the courses --Done 
 Check the date and location on thursday (course for the VM's) --Done
+
+signed vs unsigned Chars and int
+GeoMagic 
+3.1.1.3 integer types => wtf
+uppder bound and lower bound 
+Listing 11 UnsignedVsSigned.cpp 

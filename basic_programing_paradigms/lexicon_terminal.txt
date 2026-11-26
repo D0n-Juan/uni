@@ -1,6 +1,7 @@
 Terminal/shell/bash Commands:
 - gvim          => nvim 
 - g++           => compile 
+  - -o newName.out
 - ./name.out    => execute the out
 - echo$?        => return the output of the main variable 
 - man xy        => help command 
@@ -9,6 +10,9 @@ Terminal/shell/bash Commands:
 - rm            => remove/delete
   -rmdir          => remove directory 
   -rm -r          => remove recursive => delete non empty directory
+- cp            => copy 
+- mv            => move/rename 
+
 
 Movement:
 - ls            => list ordner

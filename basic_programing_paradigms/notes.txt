@@ -40,8 +40,4 @@ Simulation:
 Emulation:
   - alters reality, real world changes are measurable 
 
-Terminal Commands:
-- gvim          => nvim 
-- g++           => compile 
-- ./name.out    => to execute the result 
 
