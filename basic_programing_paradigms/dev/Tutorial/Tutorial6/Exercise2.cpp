@@ -6,8 +6,8 @@ using namespace std;
 bool Palindromedetector(string word){
   for(int i = 0; i < word.length()/2; i++){
     char start = word[i];
-    char end = word[word.length()-i];
-    if(start != end){
+    char end = word[word.length()-(i+1)];
+    if(tolower(start) != tolower(end)){
       return false;
     }
   }
