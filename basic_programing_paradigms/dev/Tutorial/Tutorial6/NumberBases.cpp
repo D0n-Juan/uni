@@ -48,8 +48,26 @@ string toHexa(int number){
   return result;
 }
 
+string toBase(int base, int number){
+  if(number == 0){return "0";}
+  int counter = number;
+  string result = "";
+  string bases = "ABCDEFGHIGKLNOPQRSTUVWXYZ"; //this is up to base 35
+  while(counter > 0){
+    int subresult = counter % base;
+    if(subresult >= 10){
+      result = bases[subresult-10] + result;
+    }
+    else{
+      result = to_string(subresult) + result;
+    }
+    counter = counter / base;
+  }
+
+  return result;
+}
 int main(){
   int input;
   cin >> input;
-  cout << toHexa(input) << endl;
+  cout << toBase(24,input) << endl;
 }
