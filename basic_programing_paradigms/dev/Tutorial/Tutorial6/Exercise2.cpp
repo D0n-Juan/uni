@@ -4,9 +4,9 @@
 using namespace std;
 
 bool Palindromedetector(string word){
-  for(int i = 0; i < word.lenght()/2; i++){
-    string start = word[i];
-    string end = word[-i];
+  for(int i = 0; i < word.length()/2; i++){
+    char start = word[i];
+    char end = word[word.length()-i];
     if(start != end){
       return false;
     }
@@ -14,6 +14,8 @@ bool Palindromedetector(string word){
   return true;
 }
 
+int main(){
 string input;
 cin >> input;
 cout << Palindromedetector(input) << endl;
+}
