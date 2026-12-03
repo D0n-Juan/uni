@@ -66,6 +66,8 @@ functions :
   -continue
   -return
 
+
+
   ++i preincrement => immidietly i+1
   i++ postincrement => works with initaly with i as a copy and after ; with i+1
 
