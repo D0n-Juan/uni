@@ -59,6 +59,8 @@ functions :
   do{function} while(condition)
   for(var, condition, increment){function}
   namespace xy{function}
+  
+  !!! CALL BY VALUE AND CALL BY REFERENCE ADD !!!
 
   -break
   -continue
